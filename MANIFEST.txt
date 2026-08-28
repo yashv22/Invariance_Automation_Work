@@ -1,0 +1,13 @@
+.gitattributes	48 bytes
+.gitignore	263 bytes
+PROJECT_INFO.md	2668 bytes
+README.md	12866 bytes
+configs/hardware_config.md	916 bytes
+docs/system_overview.md	3256 bytes
+models/my_model.pt	52037643 bytes
+requirements.txt	156 bytes
+src/README.md	714 bytes
+src/fiducial_alignment/fiducial_detector.py	10190 bytes
+src/fiducial_alignment/pcb_rotated_scan.py	56813 bytes
+src/inspection/yolo_pcb_detection.py	10783 bytes
+src/reporting/final_report.py	9055 bytes

@@ -1,0 +1,10 @@
+# Core Python dependencies used by the supplied scripts
+opencv-python
+numpy
+pandas
+pyserial
+ultralytics
+shapely
+
+# Hardware-specific dependency
+# arena-api

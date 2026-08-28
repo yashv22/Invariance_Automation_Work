@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Runtime outputs
+scan_results/
+debugging/
+debug_selected/
+output_images_detect_*/
+final_report*/
+annotations/
+annotated_images/
+
+# Local machine data
+*.gbr
+*.gbr.txt
+*.pos
+
+# OS files
+.DS_Store
+Thumbs.db
